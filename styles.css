@@ -1,14 +1,86 @@
+@import url("https://fonts.googleapis.com/css2?family=Geomini:wght@200..800&display=swap");
+
+/* general rules */
 * {
   margin: 0;
   padding: 0;
 }
 
 body {
-  background-color: black;
-  color: aliceblue;
+  background-color: rgb(209, 209, 209);
+  color: rgb(33, 33, 33);
   font-family: "Geomini", sans-serif;
 }
 
 img {
   max-width: 100%;
+}
+
+/* class selectors */
+.home-header {
+  text-align: center;
+  padding: 20px 0;
+  border-bottom: 2px solid #2c2b2b;
+  margin-bottom: 30px;
+}
+
+.filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  max-width: 220px;
+}
+
+.card {
+  position: relative;
+}
+
+.card img {
+  display: block;
+}
+
+.card .card-title,
+.card .card-tag {
+  opacity: 0;
+  position: absolute;
+  bottom: 12px;
+  color: white;
+  font-size: 10px;
+  font-weight: normal;
+}
+
+.card .card-title {
+  left: 12px;
+}
+
+.card .card-tag {
+  right: 12px;
+}
+
+.card:hover {
+  transition: all 800ms ease-in-out;
+}
+
+.card:hover .card-title,
+.card:hover .card-tag,
+.card:hover::before {
+  opacity: 1;
+  transition: all 800ms ease-in-out;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  background: #0f2630;
+  background: linear-gradient(
+    0deg,
+    rgba(15, 38, 48, 1) 0%,
+    rgba(77, 72, 24, 0.35) 100%
+  );
 }
