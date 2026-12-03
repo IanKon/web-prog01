@@ -3,100 +3,120 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>lightbox carousel</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Lightbox Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="home-header">
       <h1>Lightbox</h1>
+      <p class="subtitle">A small gallery: filter the photos, click one to open it full screen</p>
     </header>
+
     <main>
       <section>
-        <h2>This is a lightbox test created on an array of images</h2>
-        <div class="filter-container">
-          <article class="card">
-            <img
-              src="https://images.pexels.com/photos/8180489/pexels-photo-8180489.jpeg"
-              alt="some flowers in the garden"
-            />
-            <h3 class="card-title">Flower in the garden</h3>
-            <span class="card-tag">nature</span>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="nature">Nature</button>
+          <button class="filter-btn" data-filter="city">City</button>
+          <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+        </div>
+
+        <div class="gallery">
+          <article class="card" data-category="nature">
+            <img src="https://images.pexels.com/photos/2918595/pexels-photo-2918595.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Turquoise alpine lake in the Sierra Nevada" />
+            <div class="card-info">
+              <h3 class="card-title">Alpine lake</h3>
+              <span class="card-tag">nature</span>
+            </div>
           </article>
-          <article class="card">
-            <img
-              src="https://images.pexels.com/photos/8180489/pexels-photo-8180489.jpeg"
-              alt="some flowers in the garden"
-            />
-            <h3 class="card-title">Flower in the garden</h3>
-            <span class="card-tag">nature</span>
+
+          <article class="card" data-category="city">
+            <img src="https://images.pexels.com/photos/13211819/pexels-photo-13211819.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Night street with neon signs and light trails" />
+            <div class="card-info">
+              <h3 class="card-title">Neon night</h3>
+              <span class="card-tag">city</span>
+            </div>
           </article>
-          <article class="card">
-            <img
-              src="https://images.pexels.com/photos/8180489/pexels-photo-8180489.jpeg"
-              alt="some flowers in the garden"
-            />
-            <h3 class="card-title">Flower in the garden</h3>
-            <span class="card-tag">nature</span>
+
+          <article class="card" data-category="wildlife">
+            <img src="https://images.pexels.com/photos/7193043/pexels-photo-7193043.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Close-up of a red fox" />
+            <div class="card-info">
+              <h3 class="card-title">Red fox</h3>
+              <span class="card-tag">wildlife</span>
+            </div>
           </article>
-          <article class="card">
-            <img
-              src="https://images.pexels.com/photos/8180489/pexels-photo-8180489.jpeg"
-              alt="some flowers in the garden"
-            />
-            <h3 class="card-title">Flower in the garden</h3>
-            <span class="card-tag">nature</span>
+
+          <article class="card" data-category="nature">
+            <img src="https://images.pexels.com/photos/722497/pexels-photo-722497.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mountains reflected in a calm lake" />
+            <div class="card-info">
+              <h3 class="card-title">Mirror lake</h3>
+              <span class="card-tag">nature</span>
+            </div>
           </article>
-          <article class="card">
-            <img
-              src="https://images.pexels.com/photos/8180489/pexels-photo-8180489.jpeg"
-              alt="some flowers in the garden"
-            />
-            <h3 class="card-title">Flower in the garden</h3>
-            <span class="card-tag">nature</span>
+
+          <article class="card" data-category="city">
+            <img src="https://images.pexels.com/photos/3079713/pexels-photo-3079713.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Street in Prague at sunset" />
+            <div class="card-info">
+              <h3 class="card-title">Prague sunset</h3>
+              <span class="card-tag">city</span>
+            </div>
           </article>
-          <article class="card">
-            <img
-              src="https://images.pexels.com/photos/8180489/pexels-photo-8180489.jpeg"
-              alt="some flowers in the garden"
-            />
-            <h3 class="card-title">Flower in the garden</h3>
-            <span class="card-tag">nature</span>
+
+          <article class="card" data-category="wildlife">
+            <img src="https://images.pexels.com/photos/14014384/pexels-photo-14014384.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Red fox among autumn leaves" />
+            <div class="card-info">
+              <h3 class="card-title">Autumn fox</h3>
+              <span class="card-tag">wildlife</span>
+            </div>
           </article>
-          <article class="card">
-            <img
-              src="https://images.pexels.com/photos/8180489/pexels-photo-8180489.jpeg"
-              alt="some flowers in the garden"
-            />
-            <h3 class="card-title">Flower in the garden</h3>
-            <span class="card-tag">nature</span>
+
+          <article class="card" data-category="nature">
+            <img src="https://images.pexels.com/photos/3380604/pexels-photo-3380604.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foggy lake with pink blossoms" />
+            <div class="card-info">
+              <h3 class="card-title">Foggy morning</h3>
+              <span class="card-tag">nature</span>
+            </div>
           </article>
-          <article class="card">
-            <img
-              src="https://images.pexels.com/photos/8180489/pexels-photo-8180489.jpeg"
-              alt="some flowers in the garden"
-            />
-            <h3 class="card-title">Flower in the garden</h3>
-            <span class="card-tag">nature</span>
+
+          <article class="card" data-category="city">
+            <img src="https://images.pexels.com/photos/3089470/pexels-photo-3089470.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Quiet street with street lights in the evening" />
+            <div class="card-info">
+              <h3 class="card-title">Evening lights</h3>
+              <span class="card-tag">city</span>
+            </div>
           </article>
-          <article class="card">
-            <img
-              src="https://images.pexels.com/photos/8180489/pexels-photo-8180489.jpeg"
-              alt="some flowers in the garden"
-            />
-            <h3 class="card-title">Flower in the garden</h3>
-            <span class="card-tag">nature</span>
+
+          <article class="card" data-category="wildlife">
+            <img src="https://images.pexels.com/photos/6243524/pexels-photo-6243524.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Red fox standing among rocks" />
+            <div class="card-info">
+              <h3 class="card-title">On the rocks</h3>
+              <span class="card-tag">wildlife</span>
+            </div>
           </article>
         </div>
-        <!-- filter-container -->
       </section>
     </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lb-btn lb-close" aria-label="Close">&times;</button>
+      <button class="lb-btn lb-prev" aria-label="Previous">&#8249;</button>
+      <figure class="lb-content">
+        <img class="lb-img" src="" alt="" />
+        <figcaption class="lb-caption"></figcaption>
+      </figure>
+      <button class="lb-btn lb-next" aria-label="Next">&#8250;</button>
+    </div>
+
     <footer>
-      <p>This is some text for the footer</p>
+      <p>Photos from <a href="https://www.pexels.com" target="_blank">Pexels</a> · made by Ian Kononenko</p>
       <nav>
         <ul>
-          <li>link to somewhere</li>
+          <li><a href="https://github.com/IanKon/web-prog01" target="_blank">Source code</a></li>
+          <li><a href="#">Back to top</a></li>
         </ul>
       </nav>
     </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
