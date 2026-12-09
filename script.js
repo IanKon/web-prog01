@@ -1,5 +1,6 @@
 const buttons = document.querySelectorAll(".filter-btn");
 const cards = document.querySelectorAll(".card");
+document.querySelector(".subtitle").textContent = `${cards.length} photos · filter them or click one to open it full screen`;
 
 buttons.forEach((button) => {
   button.addEventListener("click", () => {
