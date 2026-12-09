@@ -52,10 +52,12 @@ function visibleCards() {
 
 function showImage(index) {
   const list = visibleCards();
-  current = (index + list.length) % list.length;  const img = list[current].querySelector("img");
+  current = (index + list.length) % list.length;
+  const img = list[current].querySelector("img");
   const title = list[current].querySelector(".card-title").textContent;
 
-  lbImg.src = img.src.replace("w=800", "w=1600");  lbImg.alt = img.alt;
+  lbImg.src = img.src.replace("w=800", "w=1600");
+  lbImg.alt = img.alt;
   lbCaption.textContent = `${title} — ${current + 1} / ${list.length}`;
 }
 
