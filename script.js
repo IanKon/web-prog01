@@ -1,3 +1,28 @@
+const photos = [
+  { src: "https://images.pexels.com/photos/2918595/pexels-photo-2918595.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Alpine lake", tag: "nature", alt: "Turquoise alpine lake in the Sierra Nevada" },
+  { src: "https://images.pexels.com/photos/13211819/pexels-photo-13211819.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Neon night", tag: "city", alt: "Night street with neon signs and light trails" },
+  { src: "https://images.pexels.com/photos/7193043/pexels-photo-7193043.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Red fox", tag: "wildlife", alt: "Close-up of a red fox" },
+  { src: "https://images.pexels.com/photos/722497/pexels-photo-722497.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Mirror lake", tag: "nature", alt: "Mountains reflected in a calm lake" },
+  { src: "https://images.pexels.com/photos/3079713/pexels-photo-3079713.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Prague sunset", tag: "city", alt: "Street in Prague at sunset" },
+  { src: "https://images.pexels.com/photos/14014384/pexels-photo-14014384.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Autumn fox", tag: "wildlife", alt: "Red fox among autumn leaves" },
+  { src: "https://images.pexels.com/photos/3380604/pexels-photo-3380604.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Foggy morning", tag: "nature", alt: "Foggy lake with pink blossoms" },
+  { src: "https://images.pexels.com/photos/3089470/pexels-photo-3089470.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Evening lights", tag: "city", alt: "Quiet street with street lights in the evening" },
+  { src: "https://images.pexels.com/photos/6243524/pexels-photo-6243524.jpeg?auto=compress&cs=tinysrgb&w=800", title: "On the rocks", tag: "wildlife", alt: "Red fox standing among rocks" }
+];
+
+const gallery = document.querySelector(".gallery");
+
+photos.forEach((photo) => {
+  gallery.innerHTML += `
+    <article class="card" data-category="${photo.tag}">
+      <img src="${photo.src}" alt="${photo.alt}" />
+      <div class="card-info">
+        <h3 class="card-title">${photo.title}</h3>
+        <span class="card-tag">${photo.tag}</span>
+      </div>
+    </article>`;
+});
+
 const buttons = document.querySelectorAll(".filter-btn");
 const cards = document.querySelectorAll(".card");
 document.querySelector(".subtitle").textContent = `${cards.length} photos · filter them or click one to open it full screen`;
