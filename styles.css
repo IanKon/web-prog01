@@ -237,3 +237,27 @@ footer ul {
   gap: 20px;
   margin-top: 8px;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+.card {
+  animation: fadeIn 600ms ease both;
+  transition: box-shadow 400ms ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 30px rgba(242, 166, 90, 0.35);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
