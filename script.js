@@ -15,7 +15,7 @@ const gallery = document.querySelector(".gallery");
 photos.forEach((photo) => {
   gallery.innerHTML += `
     <article class="card" data-category="${photo.tag}">
-      <img src="${photo.src}" alt="${photo.alt}" />
+      <a href="${photo.src}"><img src="${photo.src}" alt="${photo.alt}" /></a>
       <div class="card-info">
         <h3 class="card-title">${photo.title}</h3>
         <span class="card-tag">${photo.tag}</span>
@@ -73,7 +73,10 @@ function closeLightbox() {
 }
 
 cards.forEach((card) => {
-  card.addEventListener("click", () => openLightbox(card));
+  card.addEventListener("click", (e) => {
+    e.preventDefault();
+    openLightbox(card);
+  });
 });
 
 lightbox.querySelector(".lb-close").addEventListener("click", closeLightbox);
