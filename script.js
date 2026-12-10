@@ -27,6 +27,15 @@ const buttons = document.querySelectorAll(".filter-btn");
 const cards = document.querySelectorAll(".card");
 document.querySelector(".subtitle").textContent = `${cards.length} photos · filter them or click one to open it full screen`;
 
+const countByTag = (tag) => photos.filter((photo) => photo.tag === tag).length;
+
+buttons.forEach((button) => {
+  const tag = button.dataset.filter;
+  if (tag !== "all") button.textContent += ` (${countByTag(tag)})`;
+});
+
+photos.forEach((photo) => console.log(photo.title));
+
 buttons.forEach((button) => {
   button.addEventListener("click", () => {
     const filter = button.dataset.filter;
